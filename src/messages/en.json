@@ -1,0 +1,145 @@
+{
+  "common": {
+    "save": "Save", "saving": "Saving…", "saved": "Saved", "cancel": "Cancel", "close": "Close", "back": "Back", "next": "Next", "previous": "Previous",
+    "edit": "Edit", "search": "Search", "filter": "Filter", "clear": "Clear", "all": "All", "optional": "optional", "yes": "Yes", "no": "No",
+    "page": "Page {page} of {pages}", "results": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "emptyTitle": "Nothing here yet", "emptyFiltered": "Nothing matches your search or filters", "clearFilters": "Clear filters",
+    "loading": "Loading…", "errorTitle": "This page could not load", "errorBody": "Check your internet connection and try again.", "tryAgain": "Try again",
+    "notFoundTitle": "Page not found", "notFoundBody": "It may have been moved, or you may not have access to it.", "goHome": "Go to home",
+    "from": "From", "to": "To", "choose": "Choose…", "none": "None", "call": "Call", "photoOf": "Photo of {name}", "active": "Active", "inactive": "Inactive",
+    "activate": "Activate", "deactivate": "Deactivate", "status": "Status", "reason": "Reason", "signOut": "Log out", "platform": "App admin"
+  },
+  "nav": {
+    "main": "Main menu", "home": "Home", "members": "Members", "checkin": "Check-in", "renewals": "Renewals", "more": "More", "payments": "Payments", "attendance": "Attendance",
+    "plans": "Plans", "settings": "Gym settings", "staff": "Staff", "subscription": "App subscription", "audit": "Activity log", "import": "Import members",
+    "gyms": "Gyms", "saasPlans": "App plans"
+  },
+  "status": {
+    "upcoming": "Upcoming", "active": "Active", "expiring": "Expiring soon", "expired": "Expired", "cancelled": "Cancelled", "none": "No plan", "archived": "Archived", "current": "All active"
+  },
+  "methods": { "cash": "Cash", "upi": "UPI", "card": "Card", "bank": "Bank transfer" },
+  "duration": { "day": "{count, plural, one {# day} other {# days}}", "month": "{count, plural, one {# month} other {# months}}", "days": "Days", "months": "Months" },
+  "access": {
+    "trial": "Free trial", "active": "Active", "grace": "Grace period", "readonly": "Read-only", "suspended": "Suspended",
+    "trialBanner": "Free trial: {days, plural, =0 {last day today} one {# day left} other {# days left}}",
+    "graceBanner": "Your subscription ended. You can keep working until {date}.",
+    "readonlyBanner": "Your subscription ended. You can view your data but not change it. Please renew to continue.",
+    "suspendedTitle": "This gym is suspended", "suspendedBody": "Your data is safe. Please contact support to reactivate your account.",
+    "noAccessTitle": "You do not have access", "noAccessBody": "Ask the gym owner if you need to see this page."
+  },
+  "auth": {
+    "loginTitle": "Log in", "signupTitle": "Create your account", "signupIntro": "14-day free trial. No card needed.", "name": "Your name", "email": "Email", "password": "Password",
+    "newPassword": "New password", "passwordHint": "At least 8 characters", "login": "Log in", "signup": "Create account", "forgot": "Forgot password?",
+    "noAccount": "New gym?", "haveAccount": "Already have an account?", "forgotTitle": "Reset your password", "forgotIntro": "We will email you a link to set a new password.",
+    "sendLink": "Send link", "linkSent": "If this email has an account, a link is on its way. It works for 1 hour.", "resetTitle": "Set a new password", "inviteTitle": "Welcome! Set your password",
+    "setPassword": "Set password", "passwordSet": "Password saved. Please log in.", "badLink": "This link is not valid or has expired.", "askNewLink": "Get a new link"
+  },
+  "email": {
+    "resetSubject": "Reset your password",
+    "resetBody": "Hello {name},\n\nUse this link to set a new password:\n{link}\n\nIt works for {hours, plural, one {# hour} other {# hours}}. If you did not ask for this, ignore this email.",
+    "inviteSubject": "You have been added to {gym}",
+    "inviteBody": "Hello {name},\n\n{gym} has added you as staff. Set your password here:\n{link}\n\nThe link works for 7 days."
+  },
+  "setup": {
+    "title": "Set up your gym", "step": "Step {step} of 3", "details": "Gym details", "logo": "Logo and GST", "plan": "Your first plan", "finish": "Finish setup",
+    "planHint": "You can add more plans later.", "logoHint": "JPG, PNG or WebP, up to 4 MB", "logoFailed": "Your gym is ready, but the logo was not saved. You can add it in Gym settings."
+  },
+  "gym": {
+    "name": "Gym name", "address": "Address", "city": "City", "state": "State", "pincode": "PIN code", "phone": "Phone", "gstin": "GSTIN", "logo": "Logo"
+  },
+  "members": {
+    "title": "Members", "add": "Add member", "addTitle": "Add member", "editTitle": "Edit member", "searchHint": "Name, phone or member code", "empty": "No members yet. Add your first member.",
+    "name": "Full name", "phone": "Mobile number", "email": "Email", "photo": "Photo", "takePhoto": "Add photo", "changePhoto": "Change photo", "gender": "Gender", "male": "Male", "female": "Female", "other": "Other",
+    "dob": "Date of birth", "address": "Address", "emergencyName": "Emergency contact name", "emergencyPhone": "Emergency contact number", "joinedOn": "Joining date", "notes": "Notes",
+    "more": "More details", "code": "Member code", "archive": "Archive", "archiveHint": "Archived members are hidden from lists. Their history is kept.", "restore": "Restore", "archivedNote": "This member is archived.",
+    "archivedDone": "Member archived", "restoredDone": "Member restored", "added": "Member added", "photoFailed": "The member is saved, but the photo was not. {reason}",
+    "withPlan": "Add a plan now", "joinedBetween": "Joined", "validTill": "Valid till {date}", "endedOn": "Ended {date}", "startsOn": "Starts {date}", "due": "Due {amount}", "noDues": "No dues",
+    "details": "Details", "memberships": "Memberships", "payments": "Payments", "attendance": "Attendance", "followUps": "Follow-ups", "qr": "Member QR code", "qrHint": "Show or print this code for quick check-in.", "print": "Print",
+    "noMemberships": "No memberships yet", "noPayments": "No payments yet", "noAttendance": "No visits yet", "seeAll": "See all", "imported": "Imported", "importedPaid": "Paid before import: {amount}"
+  },
+  "sale": {
+    "renew": "Renew", "sell": "Add plan", "renewTitle": "Renew membership", "plan": "Plan", "start": "Start date", "end": "Last day: {date}", "joiningFee": "Joining fee", "discount": "Discount", "total": "Total",
+    "paid": "Paying now", "balance": "Balance", "dueDate": "Balance due by", "method": "Payment method", "reference": "Reference number", "fullyPaid": "Fully paid", "noPlans": "Add a plan first, then you can sell it.", "addPlan": "Add a plan",
+    "done": "Membership saved", "cancel": "Cancel membership", "cancelHint": "The membership stops today and its dues are removed. Payments stay in your records.", "cancelled": "Membership cancelled", "keep": "Keep it", "gstIncluded": "GST included"
+  },
+  "payments": {
+    "title": "Payments", "searchHint": "Name, phone, receipt or reference", "empty": "No payments yet", "collect": "Collect payment", "collectShort": "Collect", "amount": "Amount", "collected": "Payment saved", "due": "Due now: {amount}",
+    "nextDue": "Next due date, if a balance remains", "method": "Method", "type": "Type", "payment": "Payment", "void": "Void", "refund": "Refund", "voided": "Voided", "net": "Net collection", "date": "Date",
+    "voidTitle": "Void this payment", "voidHint": "Use this if the payment was entered by mistake. The amount becomes due again.", "voidDone": "Payment voided",
+    "refundTitle": "Refund this payment", "refundHint": "Use this when you give money back. You can refund up to {amount}.", "refundDone": "Refund saved", "refunded": "Refunded {amount}", "corrections": "Corrections", "receipt": "Receipt", "download": "Open PDF receipt",
+    "collectedBy": "Collected by", "viewMember": "View member", "for": "For"
+  },
+  "receipt": {
+    "title": "Payment receipt", "number": "Receipt no.", "date": "Date", "member": "Member", "code": "Member code", "phone": "Phone", "plan": "Plan", "period": "Period", "price": "Plan price", "joiningFee": "Joining fee", "discount": "Discount",
+    "total": "Membership total", "taxable": "Taxable value", "cgst": "CGST {rate}%", "sgst": "SGST {rate}%", "gstNote": "Prices include GST. Tax shown is for this payment.", "received": "Amount received", "method": "Paid by", "reference": "Reference", "balance": "Balance after this payment",
+    "paidEarlier": "Paid before import", "collectedBy": "Collected by", "footer": "This is a computer-generated receipt.", "voided": "VOID", "gstin": "GSTIN: {gstin}", "phoneLine": "Phone: {phone}", "refunded": "Refunded"
+  },
+  "checkin": {
+    "title": "Check-in", "label": "Phone, member code or QR", "submit": "Check in", "scan": "Scan QR", "stopScan": "Stop camera", "cameraError": "The camera could not open. Allow camera access, or type the phone number.", "scanHint": "Hold the QR code in front of the camera",
+    "allowed": "Checked in", "overridden": "Checked in with override", "duplicate": "Already checked in", "denied": "Do not allow", "deniedExpired": "Membership expired", "deniedUpcoming": "Membership has not started", "deniedCancelled": "Membership cancelled", "deniedNone": "No membership",
+    "lastVisit": "Last check-in: {time}", "expiry": "Expiry", "dues": "Dues", "allowAnyway": "Allow anyway", "overrideReason": "Reason for allowing", "noOverride": "Ask the owner to allow this member.", "nextMember": "Next member"
+  },
+  "attendance": {
+    "title": "Attendance", "empty": "No check-ins yet", "kind": "Type", "normal": "Normal", "override": "Override", "phone": "Phone", "code": "Code", "qr": "QR", "by": "By {name}"
+  },
+  "renewals": {
+    "title": "Renewals", "week": "In 7 days", "today": "Today", "expired": "Expired", "dues": "Pending dues", "emptyWeek": "No plans end in the next 7 days", "emptyToday": "No plans end today", "emptyExpired": "No expired members", "emptyDues": "Nobody owes you money",
+    "followUp": "Follow-up", "followUpFilter": "Follow-ups", "followUpDue": "Due now", "followUpNone": "Not contacted", "note": "Note", "nextDate": "Next follow-up date", "addNote": "Add note", "noteSaved": "Note saved", "endsToday": "Ends today", "endsIn": "{days, plural, one {Ends tomorrow} other {Ends in # days}}",
+    "endedAgo": "{days, plural, one {Ended yesterday} other {Ended # days ago}}", "dueOn": "Due by {date}", "nextOn": "Follow up on {date}", "noFollowUps": "No notes yet"
+  },
+  "dashboard": {
+    "title": "Home", "active": "Active members", "joined": "New this month", "checkins": "Check-ins today", "todayCollection": "Collected today", "monthCollection": "Collected this month", "dues": "Total dues", "expiring": "Expiring in 7 days", "expired": "Expired",
+    "chart": "Collection, last 6 months", "chartHint": "After voids and refunds. Choose a month to see its payments."
+  },
+  "plans": {
+    "title": "Plans", "add": "Add plan", "editTitle": "Edit plan", "name": "Plan name", "duration": "Duration", "unit": "Days or months", "price": "Price", "joiningFee": "Joining fee", "empty": "No plans yet", "searchHint": "Plan name", "priceHint": "Include GST if you charge it",
+    "editNote": "Changes apply to new sales only. Existing memberships stay the same."
+  },
+  "settings": {
+    "title": "Gym settings", "gstEnabled": "Show GST on receipts", "gstRate": "GST rate (%)", "gstRateHint": "Check the correct rate with your accountant.", "prefix": "Member code starts with", "prefixHint": "Used for new members only", "duplicate": "Block repeat check-in for (minutes)", "duplicateHint": "Use 0 to allow repeat check-ins",
+    "staffOverride": "Staff can allow expired members to enter", "details": "Gym details", "gst": "GST", "checkin": "Check-in and codes", "changeLogo": "Change logo"
+  },
+  "staff": {
+    "title": "Staff", "add": "Add staff", "editTitle": "Edit staff", "name": "Name", "email": "Email", "phone": "Mobile number", "owner": "Owner", "staff": "Staff", "invited": "Staff added. We sent them an email to set a password.", "resend": "Resend invite", "resent": "Invite sent", "inviteFailed": "Staff added, but the email was not sent. Use Resend invite.",
+    "searchHint": "Name or email", "addHint": "Staff can manage members, payments and attendance. They cannot see monthly collection, change settings or delete anything.", "deactivateHint": "They will be logged out and cannot log in to this gym.", "empty": "No staff yet"
+  },
+  "subscription": {
+    "title": "App subscription", "plan": "Plan", "endsOn": "Valid till", "memberLimit": "Member limit", "noLimit": "No limit", "howToRenew": "To renew, contact support. Your access is extended as soon as the payment is recorded.", "membersUsed": "Members"
+  },
+  "audit": { "title": "Activity log", "searchHint": "Person or details", "empty": "No activity yet", "entity": "Area", "details": "Details" },
+  "auditEntities": { "member": "Members", "membership": "Memberships", "payment": "Payments", "plan": "Plans", "staff": "Staff", "gym": "Gym", "attendance": "Attendance", "subscription": "App subscription" },
+  "auditActions": {
+    "gymCreated": "Gym created", "settingsUpdated": "Settings changed", "memberCreated": "Member added", "memberUpdated": "Member edited", "memberArchived": "Member archived", "memberRestored": "Member restored", "membersImported": "Members imported",
+    "planCreated": "Plan added", "planUpdated": "Plan changed", "membershipSold": "Membership sold", "membershipRenewed": "Membership renewed", "membershipCancelled": "Membership cancelled",
+    "paymentCollected": "Payment collected", "paymentVoided": "Payment voided", "paymentRefunded": "Payment refunded", "checkInOverridden": "Check-in override",
+    "staffAdded": "Staff added", "staffUpdated": "Staff edited", "staffDeactivated": "Staff deactivated", "staffReactivated": "Staff activated",
+    "saasPlanSaved": "App plan saved", "subscriptionPaid": "Subscription paid", "subscriptionVoided": "Subscription payment voided", "gymSuspended": "Gym suspended", "gymReactivated": "Gym reactivated"
+  },
+  "import": {
+    "title": "Import members", "intro": "Upload an Excel (.xlsx) or CSV file. The first row must be headings. Up to 1,000 members at a time.", "file": "File", "upload": "Read file", "mapTitle": "Match your columns", "mapHint": "Choose which column in your file goes into each field.",
+    "skip": "Do not import", "preview": "Check rows", "previewTitle": "Check before importing", "ready": "{count, plural, one {# row ready} other {# rows ready}}", "problems": "{count, plural, =0 {No problems} one {# row has a problem} other {# rows have problems}}",
+    "run": "Import {count, plural, one {# member} other {# members}}", "done": "{count, plural, one {# member imported} other {# members imported}}", "failed": "{count, plural, one {# row was skipped} other {# rows were skipped}}", "downloadErrors": "Download error report", "another": "Import another file",
+    "row": "Row", "problem": "Problem", "onlyFirst": "Showing the first {count} rows. Rows with problems come first.", "planHint": "Plan names must match a plan you have already added. Dates should be day/month/year.",
+    "fields": {
+      "name": "Full name", "phone": "Mobile number", "email": "Email", "gender": "Gender", "dateOfBirth": "Date of birth", "address": "Address", "emergencyName": "Emergency contact name", "emergencyPhone": "Emergency contact number", "joinedOn": "Joining date", "notes": "Notes",
+      "planName": "Current plan", "startDate": "Plan start date", "endDate": "Plan end date", "duePaise": "Pending dues (₹)"
+    }
+  },
+  "admin": {
+    "gyms": "Gyms", "searchGyms": "Gym, city or phone", "noGyms": "No gyms yet", "members": "{count, plural, one {# member} other {# members}}", "lastActive": "Last active {time}", "endsOn": "Till {date}", "owner": "Owner", "details": "Details", "history": "Subscription history",
+    "recordPayment": "Record payment", "recordHint": "Access is extended from the current end date, or from today if it has ended.", "plan": "App plan", "amount": "Amount received", "paidOn": "Paid on", "recorded": "Payment recorded. Access is valid till {date}.", "voidPayment": "Void payment", "voidHint": "This access period will be removed.", "voided": "Voided",
+    "suspend": "Suspend gym", "suspendHint": "Everyone in this gym will be blocked. No data is deleted.", "suspended": "Gym suspended", "reactivate": "Reactivate gym", "reactivated": "Gym reactivated", "noPlans": "Add an app plan first.",
+    "plans": "App plans", "addPlan": "Add app plan", "editPlan": "Edit app plan", "planName": "Plan name", "price": "Price", "months": "Duration (months)", "limit": "Member limit", "limitHint": "Leave empty for no limit", "noSaasPlans": "No app plans yet", "upTo": "Up to {count} members", "searchPlans": "Plan name"
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Nothing was saved. Please try again.", "checkFields": "Please check the highlighted fields.", "forbidden": "You do not have permission to do this.", "notFound": "This record was not found.", "readOnly": "Your subscription has ended, so changes are blocked. Please renew.", "suspended": "This gym is suspended.",
+    "required": "This is required", "invalid": "This is not valid", "tooLong": "This is too long", "phoneInvalid": "Enter a valid phone number", "emailInvalid": "Enter a valid email", "dateInvalid": "Enter a valid date", "datePast": "Choose today or a later date", "dateFuture": "Choose today or an earlier date", "amountInvalid": "Enter a valid amount", "numberInvalid": "Enter a valid number",
+    "gstinInvalid": "Enter a valid 15-character GSTIN", "gstinNeeded": "Enter your GSTIN to show GST", "pincodeInvalid": "Enter a 6-digit PIN code", "prefixInvalid": "Use up to 8 letters, numbers or dashes, starting with a letter",
+    "phoneTaken": "Another member already has this number", "phoneTakenArchived": "An archived member has this number. Restore them instead.", "phoneTwice": "This number appears twice in the file", "memberLimit": "You have reached your plan's member limit. Please upgrade.", "memberArchived": "This member is archived. Restore them first.", "memberNotFound": "No member found",
+    "planNameTaken": "You already have a plan with this name", "planInactive": "This plan is inactive", "membershipOverlap": "This overlaps another membership. Choose a later start date.", "membershipCancelled": "This membership is already cancelled.", "discountTooMuch": "Discount is more than the total",
+    "overpayment": "This is more than the balance", "dueDateNeeded": "Choose when the balance is due", "dueDatePast": "Choose today or a later date", "alreadyVoided": "This payment is already voided.", "voidAfterRefund": "This payment has a refund, so it cannot be voided.", "refundTooMuch": "This is more than you can refund", "reasonNeeded": "Please give a reason",
+    "photosNotSetUp": "Photo storage is not set up yet.", "imageTooLarge": "The photo is larger than 4 MB", "imageType": "Use a JPG, PNG or WebP photo", "emailTaken": "This email already has an account", "alreadyHasGym": "Your account already has a gym.",
+    "fileTooLarge": "The file is larger than 2 MB", "fileType": "Use an Excel (.xlsx) or CSV file", "fileEmpty": "The file has no rows to import", "tooManyRows": "The file has more than 1,000 rows. Please split it.", "mapNamePhone": "Choose the columns for name and mobile number", "planUnknown": "No plan with this name", "endBeforeStart": "End date is before start date", "dueTooMuch": "Dues are more than the plan price",
+    "wrongLogin": "Wrong email or password", "tooManyAttempts": "Too many attempts. Please wait 15 minutes and try again.", "passwordShort": "Use at least 8 characters", "badLink": "This link is not valid or has expired."
+  }
+}
